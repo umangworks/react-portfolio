@@ -1,0 +1,125 @@
+/* index.css - adapted from your style.css, kept simple for explanation */
+
+:root {
+  --max-width: 800px;
+  --bg: #f0f4f8;
+  --text: #2c3e50;
+  --accent: #2980b9;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'Roboto Mono', monospace, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app-root {
+  width: 100%;
+  max-width: var(--max-width);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  color: #34495e;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.site-header h1, .site-header p {
+  margin: 0;
+  text-align: left;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-left: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* nav */
+.site-nav {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.nav-link {
+  margin: 0 12px;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.nav-link:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* page content area */
+.page-content {
+  flex: 1;
+}
+
+/* sections */
+section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* headings inside sections */
+section h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: var(--text);
+}
+
+/* table styles for education */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* footer pinned to bottom */
+.site-footer {
+  text-align: center;
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: #555;
+}
